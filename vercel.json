@@ -4,17 +4,9 @@
     {
       "src": "app.py",
       "use": "@vercel/python"
-    },
-    {
-      "src": "export.py",
-      "use": "@vercel/python"
     }
   ],
   "routes": [
-    {
-      "src": "/export-csv",
-      "dest": "export.py"
-    },
     {
       "src": "/(.*)",
       "dest": "app.py"
